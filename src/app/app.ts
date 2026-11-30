@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import {ToApper} from './components/to-apper/to-apper';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, ToApper],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
